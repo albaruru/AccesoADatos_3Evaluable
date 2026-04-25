@@ -1,0 +1,11 @@
+package com.example.evaluable3.repository;
+
+import com.example.evaluable3.model.Autores;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface AutoresRepository extends JpaRepository<Autores, Integer> {
+
+
+}
